@@ -1,0 +1,6 @@
+{
+  "name": "Build Tunisia",
+  "description": "Web application and content manager built from the Build Tunisia JSON export schema.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

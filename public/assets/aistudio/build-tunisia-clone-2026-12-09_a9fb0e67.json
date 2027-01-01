@@ -1,0 +1,17 @@
+{
+  "app": "Build Tunisia",
+  "version": 1,
+  "exported_at": "2026-12-09T13:17:49.608Z",
+  "settings": null,
+  "content": {
+    "Service": [],
+    "PortfolioProject": [],
+    "BlogArticle": [],
+    "ContentPage": [],
+    "Resource": [],
+    "FaqItem": [],
+    "Industry": [],
+    "Partner": [],
+    "Testimonial": []
+  }
+}
